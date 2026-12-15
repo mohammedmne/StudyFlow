@@ -7,7 +7,7 @@ StudyFlow est une application mobile développée avec React Native. Elle a pour
 Objectifs du projet
 
 * Faciliter l’organisation des tâches.
-* Planifier les activités et les séances de travail.
+* Planifier les devoirs et les séances de travail.
 * Aider les étudiants à suivre leur progression.
 * Centraliser les informations utiles aux études.
 
